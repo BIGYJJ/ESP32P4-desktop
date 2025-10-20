@@ -1,0 +1,11 @@
+info: INFO: Symbol BSP_I2S_NUM defined in multiple locations (see below). Please check if this is a correct behavior or a random name match:
+    D:\esp32p4\project-name123\components\components\bsp_extra\Kconfig:2
+    D:\esp32p4\project-name123\managed_components\waveshare__esp32_p4_nano\Kconfig:30
+CMake Error at D:/ESP_IDF/v5.4/esp-idf/tools/cmake/component.cmake:317 (message):
+  Include directory 'D:/esp32p4/project-name123/components/usb_driver/NAME'
+  is not a directory.
+Call Stack (most recent call first):
+  D:/ESP_IDF/v5.4/esp-idf/tools/cmake/component.cmake:492 (__component_add_include_dirs)
+  components/usb_driver/CMakeLists.txt:1 (idf_component_register)
+
+

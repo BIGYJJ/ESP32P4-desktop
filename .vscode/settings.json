@@ -1,0 +1,21 @@
+{
+  "C_Cpp.intelliSenseEngine": "default",
+  "idf.espIdfPathWin": "d:\\ESP_IDF\\v5.4\\esp-idf",
+  "idf.pythonInstallPath": "d:\\ESP32_TOOLS\\tools\\idf-python\\3.11.2\\python.exe",
+  "idf.openOcdConfigs": [
+    "board/esp32p4-builtin.cfg"
+  ],
+  "idf.toolsPathWin": "d:\\ESP32_TOOLS",
+  "idf.customExtraVars": {
+    "IDF_TARGET": "esp32p4"
+  },
+  "idf.portWin": "COM34",
+  "files.associations": {
+    "display.h": "c",
+    "bsp_board_extra.h": "c",
+    "esp_bt_main.h": "c",
+    "usb_host.h": "c",
+    "hid_host.h": "c",
+    "hid_usage_mouse.h": "c"
+  }
+}
